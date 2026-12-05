@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #e8eefc, #f6f0ff); color: #222; padding: 24px;
+}
+.container { max-width: 820px; margin: auto; }
+header { text-align: center; margin-bottom: 16px; }
+header h1 { margin: 0; color: #2b3a8c; }
+header p { color: #555; margin-top: 6px; }
+
+form, #result {
+  background: #fff; padding: 24px; border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.08); margin-bottom: 24px;
+}
+.row { display: flex; gap: 16px; flex-wrap: wrap; }
+.row .field { flex: 1 1 280px; }
+.field { margin-bottom: 16px; }
+label { display: block; font-weight: 600; margin-bottom: 6px; }
+.inline label { display: inline-block; font-weight: 400; margin-right: 16px; }
+input[type=text], input[type=email], input[type=tel], input[type=date], select, textarea {
+  width: 100%; padding: 10px; border: 1px solid #ccd; border-radius: 6px; font-size: 15px;
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid #5b6fe0; border-color: #5b6fe0; }
+.invalid { border-color: #d93025 !important; background: #fff6f6; }
+.error { color: #d93025; font-size: 13px; display: block; min-height: 16px; }
+
+.buttons { display: flex; gap: 12px; }
+button {
+  padding: 11px 26px; border: 0; border-radius: 6px; font-size: 16px; cursor: pointer;
+  background: #2b3a8c; color: #fff; transition: background .2s;
+}
+button:hover { background: #1f2b6b; }
+button.secondary { background: #8a8fa8; }
+button:disabled { opacity: .6; cursor: wait; }
+
+.hidden { display: none; }
+.card h2 { margin-top: 0; color: #1e7e34; border-bottom: 2px solid #1e7e34; padding-bottom: 8px; }
+.card table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+.card th, .card td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e3e6ef; vertical-align: top; }
+.card th { width: 35%; background: #f3f5fc; color: #2b3a8c; }
+.badge { display: inline-block; background: #e6ecff; color: #2b3a8c; padding: 3px 10px; border-radius: 12px; margin: 2px 4px 2px 0; font-size: 13px; }
+.ref { font-size: 14px; color: #555; }
+.alert { background: #fdecea; color: #b3261e; padding: 12px; border-radius: 6px; }
+
+@media print {
+  body { background: #fff; padding: 0; }
+  header, form, .buttons, .no-print { display: none !important; }
+  #result { box-shadow: none; padding: 0; }
+}
